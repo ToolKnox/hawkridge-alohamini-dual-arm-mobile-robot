@@ -1,0 +1,5 @@
+Apache License 2.0 - https://www.apache.org/licenses/LICENSE-2.0
+AlohaMini by Li Yiteng and Wu Zhiyong: https://github.com/liyiteng/AlohaMini @ a8ebf772ee206d682412a01da23e25f917d5c107 (LICENSE)
+AM-ARM (AM-ARM200) by Li Yiteng and Wu Zhiyong: https://github.com/liyiteng/AM-ARM @ c8dffab5763c34d822f069b64a1dbf3d4437e5c1 (LICENSE, identical text)
+Software, linked not mirrored: lerobot_alohamini https://github.com/liyiteng/lerobot_alohamini @ 92b05d1a3978577fa87f84f6ed0f17beed8e4c8b (Apache-2.0, LeRobot fork)
+Full text: source/upstream/AlohaMini/LICENSE and source/upstream/AM-ARM/LICENSE (kept in the mirror).
