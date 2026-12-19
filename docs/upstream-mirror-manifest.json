@@ -1,0 +1,2512 @@
+{
+ "slug": "alohamini-dual-arm-mobile-robot",
+ "repos": [
+  {
+   "name": "AlohaMini",
+   "repo": "liyiteng/AlohaMini",
+   "commit": "a8ebf772ee206d682412a01da23e25f917d5c107",
+   "url": "https://github.com/liyiteng/AlohaMini/tree/a8ebf772ee206d682412a01da23e25f917d5c107",
+   "mirror_dir": "source/upstream/AlohaMini",
+   "files": [
+    {
+     "path": "AlohaMini2/docs/BOM.md",
+     "size": 7976,
+     "git_blob_sha": "f4e890a47c079b5bb03fe71a495bd4b96d98ff90",
+     "sha256": "8c2c2da54a8ba4de4120251cb00b07ffc8e66a7d16c838d5de965482a4e9a780"
+    },
+    {
+     "path": "AlohaMini2/docs/assembly_guide.md",
+     "size": 10943,
+     "git_blob_sha": "8e41019225daa10d2f51204c396fa46da1e9648b",
+     "sha256": "36e022a22f36cb86b4d899347db113bd43ad95fadef8aff8590c8776ffd9b472"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/arm-camera-cables-routed.jpg",
+     "size": 82752,
+     "git_blob_sha": "f4d12d600bcb5d38b2142311c51ba39b72cfd907",
+     "sha256": "6356bc3314419174944ca4e4d1d0bda9394ff00cccdffccf8afa0fe6ee95dddc"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/cable-sleeves-installed.jpg",
+     "size": 138394,
+     "git_blob_sha": "7a71b93302bca7c0696a0a77e4bf72edf6d0c1ea",
+     "sha256": "44e3739e648bfeb999ef03a19e1528e7c6de688bf261526aabf2f5207393a650"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/chassis-drive-test.jpg",
+     "size": 98406,
+     "git_blob_sha": "7afb052924372e8b7fca32d4aa9933bbc29dbd19",
+     "sha256": "c713d9df30a8ae1d4f29ba5d8c0b874c9548e14ebe40b436a627bd018f19b84f"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/chassis-epoxy-surfaces.jpg",
+     "size": 50521,
+     "git_blob_sha": "9477aa9f54cfed1bd98e1261266529508a3c33d7",
+     "sha256": "610d6b4e80cdd32a9a48872bc4177ee611eaf418524a611011351df2d61e4292"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/chassis-frame-joiner.jpg",
+     "size": 51395,
+     "git_blob_sha": "b9e27e597f2fc369d80cb7780b439ebb1b0d0660",
+     "sha256": "c826885ba8e3f4044be9102945917cdfdfe667b41e1bcc90834fdbdc884e003a"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/chassis-joined-frame.jpg",
+     "size": 62842,
+     "git_blob_sha": "dd3b34823930d7b9fa4fb7b157e6161a3c9d2f9a",
+     "sha256": "09f228bf71bb6770e49e6e25f8985bde77a9ce173a72651b6964c33e7fcde5b4"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/chassis-kit.jpg",
+     "size": 87222,
+     "git_blob_sha": "2bd0733c2a7f2358c61f6630983b6ee932b6d5fd",
+     "sha256": "230ccf20d02e1020f13e14905a9b0c91fdbf57ae577417d30e5fcb1e3fcf8d28"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/chassis-locking-wedge.jpg",
+     "size": 64663,
+     "git_blob_sha": "554a56f0d6af6f7aa2cd5ebd6435c200fee03249",
+     "sha256": "f83bedfe8cb058c64ceb5b0109a7110272db3183ca1fb2f14bc91031a47974af"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/chest-camera-back-cover.jpg",
+     "size": 52279,
+     "git_blob_sha": "9b73a1e632cc5334b45bc35c30edde2df001eccd",
+     "sha256": "d4f0bc13a5d0ff3f38f12561064d4a28a39f35eb5415eae5f732f0f24fb504ed"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/chest-camera-installed.jpg",
+     "size": 54276,
+     "git_blob_sha": "a6ccc6b431b8e9c1ab6cbebb7a866110d8926699",
+     "sha256": "ba14e7c286f9a8c856ea399ad68fcf2be8e827807039d0194b59c1139f73b616"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/chest-camera-parts.jpg",
+     "size": 48824,
+     "git_blob_sha": "2381b3664a981d589905a95f65f3209e7c0c4ab6",
+     "sha256": "f4185a6eef64eb5299e2a4ff529c71567f5ae7edf69357f8c90bd862e6200c2d"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/compute-power-rear-bay.jpg",
+     "size": 97070,
+     "git_blob_sha": "16c7dcb89b02ff759b40be95a90b7697c2a3107b",
+     "sha256": "b134804a76810e53577b1adc24afc2c055c15a217379fb0930bc4c9c5d98cce9"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/display-bracket-parts.jpg",
+     "size": 41356,
+     "git_blob_sha": "86e027a04eda9209d0e41e7274cb5e3e5085f8a2",
+     "sha256": "703fa9e8fd0242b391f4873f884e5ab25625692ef267ac9b8e415d25364e47a0"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/display-mounted.jpg",
+     "size": 126910,
+     "git_blob_sha": "c2f190e583ccb782eab432bf016927a6a6a009a5",
+     "sha256": "79c19cb87e386d41f05ca7af90a04063c4eab91dcf79b4627fa8f0a0810e75ee"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/follower-arm-fasteners.jpg",
+     "size": 118806,
+     "git_blob_sha": "3e5a47f792f043d9ddb62a915a87221df0abbf5a",
+     "sha256": "89fd64d7019e9ac0d3f5f59adcfbf9238029a51214dcc1add8fdf4b6de8ebcb2"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/follower-arms-mounted.jpg",
+     "size": 138201,
+     "git_blob_sha": "540b8ade4658b22ec0e42d4094e7fb79e699adee",
+     "sha256": "1b6859a2f22f003e050d18a2d04dfbf036e42434fb9117be66bdbafac9c1cbfe"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/left-cable-bundle.jpg",
+     "size": 112180,
+     "git_blob_sha": "daa2b90ac565ea37f875e417d808df12bdf09ee1",
+     "sha256": "ba09189a26cacd8c64773b18589cf2c643455af4ab1066c8704e784d6a53895b"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/lift-axis-shaft.jpg",
+     "size": 36268,
+     "git_blob_sha": "7f6912968daf51ca14f04b157486c70bf6dd0878",
+     "sha256": "14b07c3a1433455d3a39731c79fbc6dc7fbd9fc000d13f1603ba11f10bc64b08"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/lift-gear-hardware.jpg",
+     "size": 45379,
+     "git_blob_sha": "c18a748697933994a2c30cb6337703eb38db3aac",
+     "sha256": "37fbbf9550daf15847d38ceb57f03d4d55d75cffcfb9b04aa2cd4c70f61812d8"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/lift-gear-on-servo.jpg",
+     "size": 47763,
+     "git_blob_sha": "11513e09db4eb63eb6d0d5d8e0f7186720ab937c",
+     "sha256": "d6e6049f43a474e47917eb2573e943e5ec75da83a1b7f5d9de3b5f70d6c0db0a"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/lift-tower-assembled.jpg",
+     "size": 84404,
+     "git_blob_sha": "45acc985d5142713722d4c69e7d40658f77a9963",
+     "sha256": "8a034b31f5db02a10d99553af66dfff5858fb0d28603acd9d9ad231ac1b61361"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/lift-tower-parts.jpg",
+     "size": 95285,
+     "git_blob_sha": "bf18229f418d37f68b0e0a08bb4dfe75c0c0ab5b",
+     "sha256": "627326dc6ec428f5f299822492c36c496484c44aac8408657ffae55007d02701"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/omni-wheel-axle-install.jpg",
+     "size": 48865,
+     "git_blob_sha": "38ce7b1dee4e26f1a03dde1c2358e873fe0526d1",
+     "sha256": "aa2dade540fbc1077bc6196aaddd67634421be57e9e53d7675af5bf46961db28"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/omni-wheel-cover-installed.jpg",
+     "size": 48070,
+     "git_blob_sha": "23fa3a7d75b2330577f0a502fb6376581a9a7131",
+     "sha256": "e98c07e53c8037aaa2e4462a376c383b4f8cc9b1ed47c37692ad203b40017566"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/omni-wheel-hardware.jpg",
+     "size": 71566,
+     "git_blob_sha": "8d9f5bb757d56e0806219a2144fb7c21cb305919",
+     "sha256": "801eb7254c4c7e4c5ce72f1018bcebcf829a606a275f22e6cef7e61310610fea"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/power-wiring.jpg",
+     "size": 133046,
+     "git_blob_sha": "529bdfe90fc79c4d098a1bfecad291c73dcdc063",
+     "sha256": "18e0eb07b02aaa3c8e99c9fb8d22d983c13fda34416b3051cc1b15af5321bf07"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/right-cable-bundle.jpg",
+     "size": 107745,
+     "git_blob_sha": "1079c623f1d138a4575b714bd4264550936a496a",
+     "sha256": "0e9e53d0375d6de55c40865df232efdc43c9a54fc865a4c2be0344bd56dd711b"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/shoulder-bearing-install.jpg",
+     "size": 51587,
+     "git_blob_sha": "c2b231491123113ceb40cd2fa28753f9049c87db",
+     "sha256": "c9505de4924e74380ebafd6e51fd1d3f65863248db757f0363ed874a52194dab"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/shoulder-bearing-kit.jpg",
+     "size": 48820,
+     "git_blob_sha": "b4a18960def8ee5dcfc47484321dd9f06ae99f48",
+     "sha256": "bd9dc7ae1fa6c343de78cfaea49a5c5a9b93a581ab407c1d74508a8e8085a3ab"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/shoulder-block-on-tower.jpg",
+     "size": 154360,
+     "git_blob_sha": "6bec4a93707878a3b5f3581f71f3e10752b7b4b1",
+     "sha256": "e3944d83b03b27cbeb22c5dc855e22a0b07106fc772b9ec865567b7cec849dd9"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/shoulder-t-frame.jpg",
+     "size": 33441,
+     "git_blob_sha": "0c3e48fa114bc8f181b446166373167f726d9798",
+     "sha256": "ac37600d44aaac35711c7ca4a2a728ba686a7c6f99df5519f86868029dcace6b"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/top-camera-back-cover.jpg",
+     "size": 80575,
+     "git_blob_sha": "4769b3f4548836ade1b45b9c421143ccf746a3b9",
+     "sha256": "946f4e0ca9fb1a3a104e3ac1b9db82e4365ccbc5e58376ada08f49bfb1cb6f52"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/top-camera-mount-installed.jpg",
+     "size": 80010,
+     "git_blob_sha": "4bbf909b5b62374c56f7ab4230eb6598dab98268",
+     "sha256": "81fd5b08a2e8a01111022649e59a1a4ba499d6d01bb491bdba781e216538abfb"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/top-camera-parts.jpg",
+     "size": 70761,
+     "git_blob_sha": "34760fa38b2a2921ea904351195f7a5f614dec3e",
+     "sha256": "445d95d2321d259d34985b049d6113f01dac32a4c9322dab30980a1fe70b8dc6"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/tower-base-locking.jpg",
+     "size": 98351,
+     "git_blob_sha": "c735644b19758e7526d7aa95a838cb1a27fa6128",
+     "sha256": "aab4a3aae43c4229995093d351f5460538003acc2a49d2b2e3295a00855e97d4"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/tower-cable-center-hole.jpg",
+     "size": 46931,
+     "git_blob_sha": "5976c56cc216d95e9ebb4cc41170b8f6c32faa68",
+     "sha256": "1b92421d93dd090a54c27724fd32f0fedd9717cad3c3f664fa76921f955a67fa"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/tower-cable-port.jpg",
+     "size": 82469,
+     "git_blob_sha": "441264e34db85877d9bb314f10c05fea794bf76e",
+     "sha256": "75ec3e86ea15e0dcf44aba805345c5fa4a21901c0a4488092ed0cc54364aff25"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/tower-cable-side-channels.jpg",
+     "size": 120495,
+     "git_blob_sha": "79666797cbf27d8c295e01164c2dd6023060962f",
+     "sha256": "848685462f34fbdcd640658c0ec68509efc0f6a65c7f9b4ca613d256fc99d34d"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/tower-in-chassis-orientation.jpg",
+     "size": 130918,
+     "git_blob_sha": "a9d78d3252c7ba04e6b54da3a0fcef20b10bd5a6",
+     "sha256": "80ee713fd80bd02d03b0202edb4783e203a59d3d8072bd719b34196ea3bcc9a7"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/wheel-connector-on-servo-disc.jpg",
+     "size": 68465,
+     "git_blob_sha": "7054d35cd6ef9295a8bfdfc3a4fd757eed8c3eba",
+     "sha256": "874cb33173c1219a3343bc9752b33e38f2d605d760a957d5125787cab1250ac0"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/wheel-connector-tightening.jpg",
+     "size": 62395,
+     "git_blob_sha": "893567aaa073d7bc708847314cf703dafce8c6d6",
+     "sha256": "f0a30adce22d8ff336ae94f608f8e2f340f7bb31b070916f5ea3880124b03583"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/wheel-connectors-and-screws.jpg",
+     "size": 84306,
+     "git_blob_sha": "9c0621d01e75e685d9dc84e4336cb444be56b2d6",
+     "sha256": "662eb76a55769440dfd21e63b091d8154286495a29bd485f4cf7b683c9e5fc90"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/wheel-servo-cable-routing.jpg",
+     "size": 71277,
+     "git_blob_sha": "b2593061fb87bf00e16e371002e4ef7ea04f8260",
+     "sha256": "bc2f6411defb4bfca891ebadbc0e288cf1224253c81dc6f9abe807d77de0888a"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/wheel-servo-id-layout.jpg",
+     "size": 63717,
+     "git_blob_sha": "9f44aeaaee04f967b374f132278f026770fe4a11",
+     "sha256": "ef5750255b52ad3ea44536108b6df3ea52cd25482bf89d500a545990995ce943"
+    },
+    {
+     "path": "AlohaMini2/docs/media/assembly/wheel-servos.jpg",
+     "size": 85497,
+     "git_blob_sha": "e0c61d36a810e55eda3809708cfe86777d9a2e7c",
+     "sha256": "79a68136d24ca570c1a8dc700f032084bcc1c829318a6cacf2b078fae38498b4"
+    },
+    {
+     "path": "AlohaMini2/docs/media/printing/bambu-studio-plate-layout.jpg",
+     "size": 186882,
+     "git_blob_sha": "31e4d8ab47b89556b49739c73862b05989d1a5e1",
+     "sha256": "b8ff96cef079d21aabd8a22dc9dd206033b5a6ac6117268130994dc8e06fbd06"
+    },
+    {
+     "path": "AlohaMini2/docs/print_guide.md",
+     "size": 2906,
+     "git_blob_sha": "fde05449287e9c2bcab77b9a1fbfbe18f32f6406",
+     "sha256": "064b93bb19dd4c72d3c83de93359c03ce52537677ccd1cd71f0f1672ef4360f0"
+    },
+    {
+     "path": "AlohaMini2/hardware/am_arm200/README.md",
+     "size": 331,
+     "git_blob_sha": "8bc81b1a0da6f2ce78fead5790b06cf63e75fe75",
+     "sha256": "8f8893dc36885c4ab51af9ee6015d22bd219ac52e017d1a10a341c0e72ed1b4d"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/OB_Buck_Converter_Mount.stl",
+     "size": 241484,
+     "git_blob_sha": "fbe13a5b8a5e134818fe7d9f9a96454f178165d1",
+     "sha256": "ad8ee98c3aa11115f2b3e6308f3701f412d7ab0c986cbbb19fc0439bb64f6bfe"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/OB_Chassis_Bearing_Cover.stl",
+     "size": 18984,
+     "git_blob_sha": "cde83d17649e60a30d5e2928f67e827537f30b41",
+     "sha256": "1498eee26547a627e85aa933b04d59e9e57c0c58ebdd16d5c1752aa8be9e650b"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/OB_Chassis_Frame_Joiner.stl",
+     "size": 54084,
+     "git_blob_sha": "e2eda653aafe87e231e3a3b2bcf271b771c3205e",
+     "sha256": "ded824535914d268b68cdc2ff6c711e8a84965ae972eb002ad88d4594bcbb5f2"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/OB_Chassis_Locking_Wedge.stl",
+     "size": 3823784,
+     "git_blob_sha": "686d25700b390e8cfab2fc261849bac986f3cb08",
+     "sha256": "99e166e0ed5c19a22725af021929ad60e3422664f53c87d5d3a7cf437f23b13d"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/OB_Chassis_Segment_1of3.stl",
+     "size": 1435984,
+     "git_blob_sha": "dd32bbfd170a5ec3ea55372e4b56069f1fb6bc58",
+     "sha256": "c9800f2b1075e084cc49cfaf3a8484de1c9eb650dcb9a42e98a84e41548fc6d8"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/OB_Chassis_Segment_1of3_PrintOptimized.stl",
+     "size": 1453184,
+     "git_blob_sha": "aa27be1533e86b24abb641e17bdfe49e168725d0",
+     "sha256": "6f380f813fc8c8277317c9b210e94c3bd2aecbf2d69b04850787921e0b86d461"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/OB_Chassis_Wheel_Axle_Connector.stl",
+     "size": 3412734,
+     "git_blob_sha": "a1725831141258f5bd766038e4a52e30a2b4bc6d",
+     "sha256": "41f50838f9b65dbea69e97084411bd1a8b85c93a9590166f8c6e22a8ee80ee61"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/OB_Main_Assembly_Post1.stl",
+     "size": 20102784,
+     "git_blob_sha": "71328c9baac0c057697517b1ac23b889c1b00600",
+     "sha256": "cc0a7353518b9627b4a9369d30236ef7c3aaf7a62a98788d2549f1f98d3d5594"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/OB_Main_Assembly_Post2.stl",
+     "size": 22352884,
+     "git_blob_sha": "3759e277dd9ed56ac9a253a0280650b610e16502",
+     "sha256": "c9fab57d48f15f1120bc9110ac5d211d23db988f41108bdf4b3494f86cb73818"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/OB_Main_Assembly_Post3.stl",
+     "size": 7727884,
+     "git_blob_sha": "989eca61cca6d9d5801e663d6a8dbcdb3b1ea577",
+     "sha256": "e0b42fb25849e898894763fe4e60bb17144bdfcba53d8708cb15d59e3462afdb"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/OB_Main_Monitor_Connector.stl",
+     "size": 230284,
+     "git_blob_sha": "7f857d49b9fbef2fb99bcf67a97096713db7fe12",
+     "sha256": "0f1fbbbe66271ee1db1f00bae4bbee8ee2f8f76f6ea1052e916c2662ae90edd9"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/OB_POST4_Mount_Adapter.stl",
+     "size": 608184,
+     "git_blob_sha": "8ca77b1f3462fe4c3bf7fd65f801f35e6ef4a939",
+     "sha256": "adb75f8cb461d65d17ff7604c90bd1134bc96ab3a11134d3c6380e2f3f8ce6e4"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/OB_POST4_RPi_Mount.stl",
+     "size": 5084,
+     "git_blob_sha": "2fb24108b7a858a8d265f31183d054205f83ee49",
+     "sha256": "06520f7beab432cc6767932fe5c6f230017f0e632fc311870e25147de860a4c1"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/OB_T_Camera_Mount.stl",
+     "size": 114484,
+     "git_blob_sha": "7883beb67a93b9a6ab82d5592d4b9a5699e6bd98",
+     "sha256": "0575d239ebd8f8c725bf3fc4c99bcee97529d6e4170a40ecf8d79731ba87da79"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/OB_T_Connector_Left.stl",
+     "size": 1346434,
+     "git_blob_sha": "03ca406b48a4d5fea71cce0659403e2b386f7c7d",
+     "sha256": "e31f22b48bd1f98e829edddfaf6b37b306c53f5c8f8ff057ce812ca904348a82"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/OB_T_Connector_Middle.stl",
+     "size": 1135184,
+     "git_blob_sha": "f903681238c3fceb5cfe6c49b09064a03f4e6598",
+     "sha256": "7b5559d9009c6b3ad1e2811e368fd27f4be58b645029212999cb2a4b34a99bb6"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/OB_T_Connector_Right.stl",
+     "size": 1326484,
+     "git_blob_sha": "26cea86176255b11934023784b17ee72e7455ada",
+     "sha256": "5ae2c53c62192dff3e47c406d79cb3388c3fabe5a0a87bf49957e7900e2be22f"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/OB_Top_Camera_Back_Cover.stl",
+     "size": 145784,
+     "git_blob_sha": "1fcf913fec1c60dabc8b6b61dcea6705c2ddcd54",
+     "sha256": "8fbd298a0eabfd84c92fb5387897ca359f81dfc347695b10e58abbd9df1dfc69"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/OB_Top_Camera_Mount.stl",
+     "size": 1956884,
+     "git_blob_sha": "2fa91a7c4e001fff8dd4784df52aa9c10ddc10b9",
+     "sha256": "d4c08dd647a4cbbb8b5f1175de4bd607e03ccf0ce3c73f309f930bfdae501efd"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/OB_Z_Axis_Servo_Gear.stl",
+     "size": 1002684,
+     "git_blob_sha": "5408774a98a29b3a9339e9d58813d2a70a9146e9",
+     "sha256": "ca0e7bce3d21a735aa96b0a71caeb2602e1237f5242e96c23d0ade0277302071"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/O_Chassis_Dowel_Pin_12_80.stl",
+     "size": 27484,
+     "git_blob_sha": "078aebabab32527be368037d04c057b414803fca",
+     "sha256": "1677ac95bed9d22380c639669f4cd87284c08b8d6715730da2114116f7264d80"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/O_Main_Assembly_Post4.stl",
+     "size": 10798084,
+     "git_blob_sha": "1426f19cd626364a775e91f0a71af60bbee82bda",
+     "sha256": "644335c001ee362ad9f681312b02986e2f7fb73963e47e01e3e1c575eaecd469"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/O_POST4_Connector_Base.stl",
+     "size": 556084,
+     "git_blob_sha": "dd4aaebc8a8944d57cc8f4ad5a9ab5b4a5447557",
+     "sha256": "67e640d86bae3298c372b656a62971fc597bf660847c7e1ada8b39c8cf267bd6"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/O_T_Connector_Cross_Bar.stl",
+     "size": 2284,
+     "git_blob_sha": "7953d0702185a25283bcb731a685030a492b5ab0",
+     "sha256": "c6ea3a2e09d45d6702ca8702adbf72c020f11a76b5ca268dc73269307a956dae"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stl/O_T_Connector_Dowel_Pin_12_25.stl",
+     "size": 27084,
+     "git_blob_sha": "58ee6b88b6f625a20533e81f6a439688e9fb3a59",
+     "sha256": "e495b8d3d7180c41a2d7c6921048a52e28ab285fb18fc5beecec5cd061041745"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/OB_Buck_Converter_Mount.stp",
+     "size": 132853,
+     "git_blob_sha": "22f5de92ffa3c90931a7efbc28e283340e1530fe",
+     "sha256": "14112ee6b805e4cca99e9470ff42c465cee20f886598ca1cd10896439e2d5b36"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/OB_Chassis_Bearing_Cover.stp",
+     "size": 35649,
+     "git_blob_sha": "c590de66c5917bd5170f48ee4cd060d8f7b88658",
+     "sha256": "69e79e2db5dda734b0a228a70fe164d00572f883452a9fc029b02b33e460810a"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/OB_Chassis_Frame_Joiner.stp",
+     "size": 36181,
+     "git_blob_sha": "bcc02e85bf66196596fea06c3f1f456c86c9c85d",
+     "sha256": "4cbc1a2d569ce1855f3ad469e21816a7f1fa8772fc80f49e71ec4e1050963dbc"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/OB_Chassis_Locking_Wedge.stp",
+     "size": 190766,
+     "git_blob_sha": "4dbc608ccb419053d3fae5d6d93f87ac5c8ebb38",
+     "sha256": "a8ae297e720354cccfad0e800d4f5dd5f6bf5d764817fab52c6e22eb0f31b738"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/OB_Chassis_Segment_1of3.stp",
+     "size": 761801,
+     "git_blob_sha": "0cba97aada52e8f7f2ba20aa6555442e34930d8e",
+     "sha256": "a0058d1f54c43d8782a759d2c267f340097a382ccc48910e79ecd19eabb68b8a"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/OB_Chassis_Segment_1of3_PrintOptimized.stp",
+     "size": 869455,
+     "git_blob_sha": "a037d925592a10539865e06ab578e4c29e486cfd",
+     "sha256": "47d986373e4daea9f7710dcb065f7137d6b74f3cd2f2adb7ad12b8bcecdaa776"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/OB_Chassis_Wheel_Axle_Connector.stp",
+     "size": 444549,
+     "git_blob_sha": "f3707870aaa6b55779e0d8077252c552d5fd65c9",
+     "sha256": "54d7ad604bd46994fc7e6f24ffafcc82a2707d5ee2a0713baa08a6531547fff7"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/OB_Main_Assembly_Post1.stp",
+     "size": 3019416,
+     "git_blob_sha": "23a3c515eca148f7beee6fae40f46e419213c48a",
+     "sha256": "9b5014bb76540d76adda2025fd80157b4552a1edf1b16766f1ca9d55e7832712"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/OB_Main_Assembly_Post2.stp",
+     "size": 4177539,
+     "git_blob_sha": "05bd67fe11804db68f7510f0d235c7493592d1ca",
+     "sha256": "24126cf3ee7900699a1aec68bf1be678864ab1f5d64ce4b8dea90a2669390d12"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/OB_Main_Assembly_Post3.stp",
+     "size": 12297083,
+     "git_blob_sha": "51b41bf6d1ed5a0e2a6c3bcf37f72b5164dcbe03",
+     "sha256": "5031903c84aae08736c1b104457444290d801a283519f306dc45223368b8ec98"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/OB_Main_Monitor_Connector.stp",
+     "size": 74864,
+     "git_blob_sha": "7f06c8e8cad450b2b2c0d1b81e7c3dcce51fd7a0",
+     "sha256": "d7a48d820baea861603b849e67257549d2fe75ac4d4086c88cac0a1271e0b875"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/OB_POST4_Mount_Adapter.stp",
+     "size": 593137,
+     "git_blob_sha": "63793c83ec0295babb5cabd1743eec8ef1898bc6",
+     "sha256": "cdaa651564d2d23f230271a16033942d94a0d3c8f169155d6fa86259e70ceaa8"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/OB_POST4_RPi_Mount.stp",
+     "size": 50066,
+     "git_blob_sha": "3f57b4ef323bce94ca52da490780367bb7f5a158",
+     "sha256": "db0430c56373ff106596e17857916f68da43e2c835b323c0c0fe7f8cb3bd196e"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/OB_T_Camera_Mount.stp",
+     "size": 100165,
+     "git_blob_sha": "81f3bfb4efc34b4100c8413cf317a19568cde3cc",
+     "sha256": "c651a914d6ad9f302d9feb1cb7b33957eacb71bf6c2afb704240a980743aed65"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/OB_T_Connector_Left.stp",
+     "size": 525936,
+     "git_blob_sha": "201b7e9e003066d13b0dc5031c65ca2969c8ffb2",
+     "sha256": "dbe58240d37c611207314cd267048e92ab5c11b9d139dc8185d3532eacb5b414"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/OB_T_Connector_Middle.stp",
+     "size": 2031294,
+     "git_blob_sha": "6ed6a560b920c0ba6803bd259a4a1014d7fe88c6",
+     "sha256": "52873c5212764159bdce5679a1a94b5bfac83db6b7b7ae19408a945a502459f4"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/OB_T_Connector_Right.stp",
+     "size": 526076,
+     "git_blob_sha": "d2dcffded35f82c113e9b1fa3a6d60f8928be3a8",
+     "sha256": "33ad4cff643d211557523d5b823d3040d8ef7d0180b3e51726b77834ea689bb6"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/OB_Top_Camera_Back_Cover.stp",
+     "size": 931512,
+     "git_blob_sha": "16ba87e5bb7bc8295719a66c9d1953759b057df3",
+     "sha256": "41441fcdaaf7e64bb9aa2e2de6c467f089a849a67977d03d8497bb35f1afabdd"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/OB_Top_Camera_Mount.stp",
+     "size": 2520709,
+     "git_blob_sha": "a4fdcdc2d4a064d0fb3a6cc0706c5dd8d61bd718",
+     "sha256": "80e85ed5add1d2a7ad646caf206aafbc9aca1175434aa224644aefdc54cfff1c"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/OB_Z_Axis_Servo_Gear.stp",
+     "size": 791080,
+     "git_blob_sha": "30c99187bb16817295dbda1bfdd54ed77139a3e7",
+     "sha256": "fd06f576eedc79c5bacc48f8a643c6604cba2794d181abc7d37f4068cdcb798f"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/O_Chassis_Dowel_Pin_12_80.stp",
+     "size": 8534,
+     "git_blob_sha": "46e96b60a9acb6286d84fda81a77642a30faa8fb",
+     "sha256": "ecfdefbf77bcdde7892b6ae8a849c1d386f035c05a7b1e256539a8ca4ddd11c6"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/O_Main_Assembly_Post4.stp",
+     "size": 6383940,
+     "git_blob_sha": "d8e11add08e36dfa1a35f232686e133bb0339dda",
+     "sha256": "35d1e299ff0eb7f536a8c06f76d6d107723c685b10251dd2f66c391b7b6dfc28"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/O_POST4_Connector_Base.stp",
+     "size": 411341,
+     "git_blob_sha": "28b831c07e533c8c144d0b0b2fde9255b7733f26",
+     "sha256": "986c93175eeb7d0f919d9339f179691d55f6578aa2e616717fe13d61dd6f1d43"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/O_T_Connector_Cross_Bar.stp",
+     "size": 24196,
+     "git_blob_sha": "5d8016228d806517f82570c5d048516509d975e5",
+     "sha256": "6277c13dd71058c1991e167b2c411e373fbc01e433fd90b0706d6d753b030d1f"
+    },
+    {
+     "path": "AlohaMini2/hardware/mobile_base2/stp/O_T_Connector_Dowel_Pin_12_25.stp",
+     "size": 8720,
+     "git_blob_sha": "5e98645fce13d0f4f849bac439c96eb9fefdbbaa",
+     "sha256": "fb8e09ea7fbacb3713eb3f8208a76e5bce281e4266c8c41b1df04a929984b418"
+    },
+    {
+     "path": "LICENSE",
+     "size": 11357,
+     "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+     "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+     "path": "README.md",
+     "size": 4356,
+     "git_blob_sha": "774978ea7aac72e753ad4217cd0b191764242583",
+     "sha256": "f7163abb6b84d6233ea84dff3b1f9d0b08ed9d37997d2c681dd1dbe55a59e2a3"
+    },
+    {
+     "path": "software/README.md",
+     "size": 572,
+     "git_blob_sha": "1fdced09168b48dc4d761824e2f93288c17a08ec",
+     "sha256": "63495834607190c69ca2fe3cca46b5e0fa3fafe21479d4954e4da638707f8555"
+    }
+   ],
+   "excluded_from_mirror": [
+    {
+     "path": "AlohaMini1/README.md",
+     "size": 4032,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/BOM.md",
+     "size": 10799,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/hardware_assembly.md",
+     "size": 6128,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/alohamini_git.png",
+     "size": 731533,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembled.jpg",
+     "size": 18406,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembled2.png",
+     "size": 724581,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/1-o.jpg",
+     "size": 390949,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/1.jpg",
+     "size": 420611,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/10.jpg",
+     "size": 733957,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/11.jpg",
+     "size": 563446,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/12.jpg",
+     "size": 615706,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/13.jpg",
+     "size": 359613,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/14.jpg",
+     "size": 284958,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/15.jpg",
+     "size": 433285,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/16.jpg",
+     "size": 542999,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/17.jpg",
+     "size": 589758,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/18.jpg",
+     "size": 362060,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/19.jpg",
+     "size": 665608,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/2.jpg",
+     "size": 1463195,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/20.jpg",
+     "size": 322312,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/21.jpg",
+     "size": 624302,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/22.jpg",
+     "size": 571062,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/23.jpg",
+     "size": 474296,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/24.jpg",
+     "size": 325501,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/25.jpg",
+     "size": 143747,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/26.jpg",
+     "size": 290942,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/27.jpg",
+     "size": 321191,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/28.jpg",
+     "size": 596095,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/29.jpg",
+     "size": 740361,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/3.jpg",
+     "size": 1322282,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/30.jpg",
+     "size": 390570,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/31.jpg",
+     "size": 262805,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/32.jpg",
+     "size": 529133,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/33.jpg",
+     "size": 568148,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/34.jpg",
+     "size": 302338,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/35.jpg",
+     "size": 62559,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/36.jpg",
+     "size": 123682,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/37.jpg",
+     "size": 136710,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/38.jpg",
+     "size": 52354,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/39.jpg",
+     "size": 151183,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/4.jpg",
+     "size": 580517,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/40.jpg",
+     "size": 144445,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/41.jpg",
+     "size": 148649,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/42.jpg",
+     "size": 138012,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/43.jpg",
+     "size": 122590,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/5.jpg",
+     "size": 605029,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/6.jpg",
+     "size": 292258,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/7.jpg",
+     "size": 294521,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/8.jpg",
+     "size": 543084,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/media/assembly/9.jpg",
+     "size": 605959,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/docs/software_setup.md",
+     "size": 728,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/AlohaMini_Assembly.stp.zip",
+     "size": 17468510,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/AlohaMini_Exploded_Assembly.stp.zip",
+     "size": 16938045,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/arms/README.md",
+     "size": 328,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/arms/stl/D_Base_SO101_Lekiwi.stl",
+     "size": 2810027,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/arms/stl/D_Base_motor_holder_SO101.stl",
+     "size": 340884,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/arms/stl/D_Motor_holder_SO101_Base.stl",
+     "size": 292784,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/arms/stl/D_Motor_holder_SO101_Wrist.stl",
+     "size": 400584,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/arms/stl/D_Rotation_Pitch_SO101.stl",
+     "size": 334884,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/arms/stl/D_Seeedstudio_Mounting_Plate_SO101.stl",
+     "size": 101884,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/arms/stl/D_Under_arm_SO101.stl",
+     "size": 525484,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/arms/stl/D_Upper_arm_SO101.stl",
+     "size": 401984,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/arms/stl/D_WaveShare_Mounting_Plate_SO101.stl",
+     "size": 37684,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/arms/stl/D_Wrist_Roll_Pitch_SO101.stl",
+     "size": 851884,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/arms/stl/D_Wrist_Roll_SO101.stl",
+     "size": 307984,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/arms/stl/F_Follower_Moving_Jaw_SO101.stl",
+     "size": 563084,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/arms/stl/F_Follower_SO-ARM101_camera_wrist_mount.stl",
+     "size": 173884,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/arms/stl/F_Follower_Wrist_Roll_Follower_SO101.stl",
+     "size": 602884,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/arms/stl/L_Leader_Handle_SO101.stl",
+     "size": 561084,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/arms/stl/L_Leader_Trigger_SO101.stl",
+     "size": 448084,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/OB_Chassis_Bearing_Cover.stp",
+     "size": 206688,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/OB_Chassis_Servo_Mount.stp",
+     "size": 442229,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/OB_Chassis_Shaft_Sleeve_12_24.stp",
+     "size": 75426,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/OB_Chassis_Side_Panel.stp",
+     "size": 107872,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/OB_Chassis_Wheel_Axle_Connector.stp",
+     "size": 1196701,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/OB_Chassis_Wheel_Guard.stp",
+     "size": 5515158,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/OB_Main_Monitor_Connector.stp",
+     "size": 74864,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/OB_T_Camera_Mount.stp",
+     "size": 105227,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/OB_T_Connector_Left.stp",
+     "size": 446719,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/OB_T_Connector_Middle.stp",
+     "size": 452740,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/OB_T_Connector_Right.stp",
+     "size": 445298,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/OB_Top_Camera_Back_Cover.stp",
+     "size": 141505,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/OB_Top_Camera_Mount.stp",
+     "size": 9403520,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/OB_Z_Axis_Bracket.stp",
+     "size": 280413,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/OB_Z_Axis_Servo_Gear.stp",
+     "size": 1305325,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/OB_Z_Axis_Servo_Mount.stp",
+     "size": 848944,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/O_Chassis_Dowel_Pin_12_37.stp",
+     "size": 29360,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/O_Chassis_Lower_Plate.stp",
+     "size": 2062391,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/O_Chassis_Upper_Plate.stp",
+     "size": 2432037,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/O_Main_Assembly_Post1.stp",
+     "size": 955186,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/O_Main_Assembly_Post2.stp",
+     "size": 3007654,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/O_Main_Assembly_Post3.stp",
+     "size": 1575297,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/O_Main_Assembly_Post4.stp",
+     "size": 16625108,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/step/O_T_Connector_Cross_Bar.stp",
+     "size": 11089,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/OB_Chassis_Bearing_Cover.stl",
+     "size": 281284,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/OB_Chassis_Servo_Mount.stl",
+     "size": 641484,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/OB_Chassis_Shaft_Sleeve_12_24.stl",
+     "size": 366184,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/OB_Chassis_Side_Panel.stl",
+     "size": 172084,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/OB_Chassis_Wheel_Axle_Connector.stl",
+     "size": 706284,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/OB_Chassis_Wheel_Guard.stl",
+     "size": 3171184,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/OB_Main_Monitor_Connector.stl",
+     "size": 230284,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/OB_T_Camera_Mount.stl",
+     "size": 113184,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/OB_T_Connector_Left.stl",
+     "size": 1198184,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/OB_T_Connector_Middle.stl",
+     "size": 649784,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/OB_T_Connector_Right.stl",
+     "size": 1179834,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/OB_Top_Camera_Back_Cover.stl",
+     "size": 35084,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/OB_Top_Camera_Mount.stl",
+     "size": 6039134,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/OB_Z_Axis_Bracket.stl",
+     "size": 1107184,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/OB_Z_Axis_Servo_Gear.stl",
+     "size": 390684,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/OB_Z_Axis_Servo_Mount.stl",
+     "size": 1623984,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/O_Chassis_Dowel_Pin_12_37.stl",
+     "size": 145584,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/O_Chassis_Lower_Plate.stl",
+     "size": 1173684,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/O_Chassis_Upper_Plate.stl",
+     "size": 1285284,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/O_Main_Assembly_Post1.stl",
+     "size": 647584,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/O_Main_Assembly_Post2.stl",
+     "size": 2038134,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/O_Main_Assembly_Post3.stl",
+     "size": 484884,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/O_Main_Assembly_Post4.stl",
+     "size": 2104884,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/hardware/mobile_base/stl/O_T_Connector_Cross_Bar.stl",
+     "size": 684,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/README.md",
+     "size": 3037,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/picture/P1.png",
+     "size": 155364,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/picture/P2.png",
+     "size": 356815,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/picture/P3.png",
+     "size": 281052,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/picture/P4.png",
+     "size": 158288,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/picture/P5.png",
+     "size": 249876,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/picture/P6.png",
+     "size": 312765,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/picture/P7.png",
+     "size": 200108,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/CMakeLists.txt",
+     "size": 1118,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/config/joint_names_Aloha.yaml",
+     "size": 264,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/export.log",
+     "size": 968688,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/launch/display.launch",
+     "size": 457,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/launch/display.launch.py",
+     "size": 1496,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/launch/gazebo.launch",
+     "size": 524,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/meshes/base_link.STL",
+     "size": 4848734,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/meshes/left_base.STL",
+     "size": 441684,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/meshes/left_link1.STL",
+     "size": 311584,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/meshes/left_link2.STL",
+     "size": 209884,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/meshes/left_link3.STL",
+     "size": 222784,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/meshes/left_link4.STL",
+     "size": 303584,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/meshes/left_link5.STL",
+     "size": 213284,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/meshes/left_link6.STL",
+     "size": 183884,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/meshes/right_base.STL",
+     "size": 441684,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/meshes/right_link1.STL",
+     "size": 311584,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/meshes/right_link2.STL",
+     "size": 209884,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/meshes/right_link3.STL",
+     "size": 222784,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/meshes/right_link4.STL",
+     "size": 303584,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/meshes/right_link5.STL",
+     "size": 213284,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/meshes/right_link6.STL",
+     "size": 183884,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/meshes/vertical_link.STL",
+     "size": 1110584,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/meshes/wheel1.STL",
+     "size": 1792084,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/meshes/wheel2.STL",
+     "size": 1792084,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/meshes/wheel3.STL",
+     "size": 1792084,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/package.xml",
+     "size": 776,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/rviz/urdf.rviz",
+     "size": 865,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/textures/init.py",
+     "size": 0,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/urdf/Aloha.csv",
+     "size": 14999,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini1/simulation/src/Aloha/urdf/Aloha.urdf",
+     "size": 25581,
+     "reason": "previous version (AlohaMini1); this package builds AlohaMini2 only"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/Link2_dp.STL",
+     "size": 12006884,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/Link3_dp.STL",
+     "size": 12006884,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/Link4_dp.STL",
+     "size": 12006884,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/back_camera.STL",
+     "size": 167184,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/base_link.STL",
+     "size": 4035034,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/chest_camera.STL",
+     "size": 167184,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/front_camera.STL",
+     "size": 167184,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/left_Base.STL",
+     "size": 6407934,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/left_Fixed_Jaw.STL",
+     "size": 201084,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/left_Lower_Arm.STL",
+     "size": 5997784,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/left_Moving_Jaw.STL",
+     "size": 76184,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/left_Rotation_Pitch.STL",
+     "size": 7940934,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/left_Upper_Arm.STL",
+     "size": 8062634,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/left_Wrist_Pitch_Roll.STL",
+     "size": 158884,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/left_camera.STL",
+     "size": 157134,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/left_wrist_yaw.STL",
+     "size": 12614684,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/right_Base.STL",
+     "size": 6407934,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/right_Fixed_Jaw.STL",
+     "size": 201084,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/right_Lower_Arm.STL",
+     "size": 5997784,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/right_Moving_Jaw.STL",
+     "size": 76184,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/right_Rotation_Pitch.STL",
+     "size": 7940934,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/right_Upper_Arm.STL",
+     "size": 8062634,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/right_Wrist_Pitch_Roll.STL",
+     "size": 158884,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/right_camera.STL",
+     "size": 157134,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/right_wrist_yaw.STL",
+     "size": 12614684,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/alohamini2_meshes/vertical_link.STL",
+     "size": 2874034,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2/urdf/alohamini2.urdf",
+     "size": 36307,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/Link2_dp.STL",
+     "size": 12006884,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/Link3_dp.STL",
+     "size": 12006884,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/Link4_dp.STL",
+     "size": 12006884,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/back_camera.STL",
+     "size": 167184,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/base_link.STL",
+     "size": 4035034,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/chest_camera.STL",
+     "size": 167184,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/front_camera.STL",
+     "size": 167184,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/left_Base.STL",
+     "size": 4675284,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/left_Fixed_Jaw.STL",
+     "size": 4365284,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/left_Lower_Arm.STL",
+     "size": 6017984,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/left_Moving_Jaw.STL",
+     "size": 75184,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/left_Rotation_Pitch.STL",
+     "size": 11185834,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/left_Upper_Arm.STL",
+     "size": 12002734,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/left_Wrist_Pitch_Roll.STL",
+     "size": 158984,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/left_camera.STL",
+     "size": 159484,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/left_wrist_yaw.STL",
+     "size": 8459284,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/right_Base.STL",
+     "size": 4675284,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/right_Fixed_Jaw.STL",
+     "size": 4365284,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/right_Lower_Arm.STL",
+     "size": 6017984,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/right_Moving_Jaw.STL",
+     "size": 75184,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/right_Rotation_Pitch.STL",
+     "size": 11185834,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/right_Upper_Arm.STL",
+     "size": 12002734,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/right_Wrist_Pitch_Roll.STL",
+     "size": 158984,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/right_camera.STL",
+     "size": 159484,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/right_wrist_yaw.STL",
+     "size": 8459284,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/alohamini2pro_meshes/vertical_link.STL",
+     "size": 2874034,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "AlohaMini2/urdf/alohamini2pro/urdf/alohamini2pro.urdf",
+     "size": 37228,
+     "reason": "simulation meshes (URDF), not needed to print or build; see upstream"
+    },
+    {
+     "path": "examples/pi0.5_openpi/README.md",
+     "size": 7302,
+     "reason": "Pi 0.5 policy example incl. a 71 MB demo GIF; see upstream"
+    },
+    {
+     "path": "examples/pi0.5_openpi/alohamini_policy.py",
+     "size": 9354,
+     "reason": "Pi 0.5 policy example incl. a 71 MB demo GIF; see upstream"
+    },
+    {
+     "path": "examples/pi0.5_openpi/data_loader.py",
+     "size": 29845,
+     "reason": "Pi 0.5 policy example incl. a 71 MB demo GIF; see upstream"
+    },
+    {
+     "path": "examples/pi0.5_openpi/evaluate_bi.py",
+     "size": 32507,
+     "reason": "Pi 0.5 policy example incl. a 71 MB demo GIF; see upstream"
+    },
+    {
+     "path": "examples/pi0.5_openpi/http_policy_server.py",
+     "size": 15958,
+     "reason": "Pi 0.5 policy example incl. a 71 MB demo GIF; see upstream"
+    },
+    {
+     "path": "examples/pi0.5_openpi/video/deploy.gif",
+     "size": 71350289,
+     "reason": "Pi 0.5 policy example incl. a 71 MB demo GIF; see upstream"
+    }
+   ]
+  },
+  {
+   "name": "AM-ARM",
+   "repo": "liyiteng/AM-ARM",
+   "commit": "c8dffab5763c34d822f069b64a1dbf3d4437e5c1",
+   "url": "https://github.com/liyiteng/AM-ARM/tree/c8dffab5763c34d822f069b64a1dbf3d4437e5c1",
+   "mirror_dir": "source/upstream/AM-ARM",
+   "files": [
+    {
+     "path": "LICENSE",
+     "size": 11357,
+     "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+     "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+     "path": "README.md",
+     "size": 6627,
+     "git_blob_sha": "0863da1685a929c702cb7931698b25158959b111",
+     "sha256": "9f062fed3344430d2507530f90de74ece88a620f77d2b9f959a1e98a5d37292f"
+    },
+    {
+     "path": "am-arm200/3d-print.md",
+     "size": 2317,
+     "git_blob_sha": "7ce49853d421c599760b24c6786ad8ecff142da8",
+     "sha256": "0d277ff914eaea51783fc3f524aac1178964acee5c2419d01766cd7f27f6894c"
+    },
+    {
+     "path": "am-arm200/bom.md",
+     "size": 4152,
+     "git_blob_sha": "1e156bb03e68e04808e00b083e693527c76d28cb",
+     "sha256": "9a6cc64293822316aa862841c1d0eb332db93014c1a107cdfdd052a212e2c9bd"
+    },
+    {
+     "path": "am-arm200/hardware_assembly.md",
+     "size": 8621,
+     "git_blob_sha": "f6201812aebf29da046d10a00b808c68494c106d",
+     "sha256": "5b4cf147fd3419e069e7a653a0bef97e6f7a822c4daeb95a64283529154b4836"
+    },
+    {
+     "path": "am-arm200/media/3d-print/default-orientation.png",
+     "size": 91354,
+     "git_blob_sha": "3b9e30640a79b0b66203151d696d3346ff088cf5",
+     "sha256": "53d6227491ccf1aa8a1714c7f83776e51300ce531c3cdde44b9afc66c8144be1"
+    },
+    {
+     "path": "am-arm200/media/3d-print/shoulder-elbow-horizontal.png",
+     "size": 90883,
+     "git_blob_sha": "b5f92743e3fae25ecf3676c118f1ee2c3c37155a",
+     "sha256": "40e43d78c772d98170ebb06bc5a5403bb398d838330b3351c2480b3f2c1176e8"
+    },
+    {
+     "path": "am-arm200/media/3d-print/shoulder-elbow-vertical.png",
+     "size": 104423,
+     "git_blob_sha": "62a0ff889ecf2240080b883be48f841bf796cf30",
+     "sha256": "89308145c016142f85f90854a332dd82f44cc1235d3b627f0e95036ca2302ae8"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/01-servo-id-labels.jpg",
+     "size": 67229,
+     "git_blob_sha": "6518e8cd9d8cf5dc73e392b46ba72e3d1a0da3d7",
+     "sha256": "4d92c63b1bb2e347255db8c5fa335ca7da899d96c82c1fd1d7d7d482973c7c46"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/02-base-servo-and-base-parts.jpg",
+     "size": 46655,
+     "git_blob_sha": "3b113c2c42da5d9f9dcefbe32151e5fd2dffefd9",
+     "sha256": "135125e04ea11df3e0058d0c67e9b25bf2f8d78b9178484a563efd0bb0fd2969"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/03-install-base-servo.jpg",
+     "size": 104058,
+     "git_blob_sha": "8849b23f82b3e8a46341e00232a53f0b6c640dcf",
+     "sha256": "56789b8ef1237578d9fa05eaf6b9265b1facc31c46c41248be5d0a4c1c47e7c2"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/04-route-base-servo-cable.jpg",
+     "size": 41864,
+     "git_blob_sha": "2fade4ddb1d359b442d9065432ef2010d08d4c9f",
+     "sha256": "e338370d04e232ebbea4934028e4b5c7153379762d02d4b5012d528851e4cc7f"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/05-mount-shoulder-servo.jpg",
+     "size": 94293,
+     "git_blob_sha": "06b5895c73ffc759d306d58e961a96943042bd1f",
+     "sha256": "fbee86861270c5b0b71ebc3c74089dd6d5d6d61de5506624fa1adaf59add442a"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/06-attach-shoulder-link.jpg",
+     "size": 84458,
+     "git_blob_sha": "3450f839f23aa55c06934c3a438e638ff441a590",
+     "sha256": "f478fe6946b4bd58c6bc9e7251f64e04259cdc3682760c8d1cc5229ba7d8382d"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/07-install-opposite-shoulder-servo.jpg",
+     "size": 96831,
+     "git_blob_sha": "995c371aabb67c2f66e5d05fb1ca230cee0b9a52",
+     "sha256": "7ccd2bebde8c7a9db7da0694b8c9bcaef78de0fd5f3f29d984e34542ad84100a"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/08-install-upper-arm-shell.jpg",
+     "size": 137986,
+     "git_blob_sha": "7bac58438e11048ee3cc6b700e38730368b30a77",
+     "sha256": "566c6bcd55d89408907764997c491c7faaac00d3dd0e74365983e4f4927f23de"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/09-upper-arm-side-view.jpg",
+     "size": 146121,
+     "git_blob_sha": "d16ee7f2836dd7c5406d19738fea0f01e064130c",
+     "sha256": "ff78fe8139b5d148237bd9767367e897d4e549c2d18f61ff05bc78ed2e539b39"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/10-bearing-and-spacer.jpg",
+     "size": 81139,
+     "git_blob_sha": "de11aaac1288b9a4c10c5c7824ec82d0a923933b",
+     "sha256": "faedbd6ffd0c3cf31b09467cde9a13a2ce72fc5edb4370e846c0f23635d7a63c"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/11-install-bearing-spacer.jpg",
+     "size": 97031,
+     "git_blob_sha": "ae2fe812b9eededb3754784b1c7ba1a39e5a9ace",
+     "sha256": "2b8cd4bf7fd67c98ac13dbe9cf08fd75754cb60f63284425aab5f219a8a4c197"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/12-elbow-parts-and-servos.jpg",
+     "size": 210679,
+     "git_blob_sha": "21b2d92e5fe1ca97e1462a549930029da0cf9871",
+     "sha256": "56ed11159d950ab9f2143d847f58a192645553f4d2703dc460b74dca5360c5e3"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/13-assemble-elbow-servo.jpg",
+     "size": 179895,
+     "git_blob_sha": "59214c8aa63d99c7ad0cf5466103feb82ab968a5",
+     "sha256": "7b3815214cd1ef477c098cc6f0a9a71f69d9cbabaf37acfe268e12ec1d28cd4c"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/14-attach-elbow-housing.jpg",
+     "size": 70940,
+     "git_blob_sha": "9f5876e0598569396d1fdb7d3a4e2274a9315e92",
+     "sha256": "a344638683879d7fb4b398f213568f189bfb47b159a10501fc6651b6d58b1c2d"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/15-close-elbow-housing.jpg",
+     "size": 57265,
+     "git_blob_sha": "8d677829078654c2dc1ea2fcd938774235c8d907",
+     "sha256": "3f9fd73da1151f60fb949c5e3aff79ccf156e6894aa3dd2fb88160cfb1bb826b"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/16-heat-set-inserts.jpg",
+     "size": 54931,
+     "git_blob_sha": "26afaf767766b27853ef02848a5df547cbafb85e",
+     "sha256": "59d7bb58f71e215e4f8f2e25f19935a924bacdcb6c80c9f9e0ec2b1d3b09475b"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/17-inserts-installed.jpg",
+     "size": 112863,
+     "git_blob_sha": "1a4e70624dda5a58daf0dc09f448ccc8fa8984e5",
+     "sha256": "d08b96bcdfceb2d12218810b9f9cbd4073919574afb4455bab206e1647bd1eb5"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/18-route-wrist-servo-cable.jpg",
+     "size": 172356,
+     "git_blob_sha": "59f4e6798db62cd4245c05da0f98a48240a70168",
+     "sha256": "cc5162aa9aa5ba04dbb84d63b9fcafde1c51e693c23a8334ab978b51ddcf2ff6"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/19-main-link-assembled.jpg",
+     "size": 119688,
+     "git_blob_sha": "cd93a10c59cb7c879827559f4a2ccd425d07ad0d",
+     "sha256": "1789ec70830a2578981ee9a64fd39d595d1358be3f0a5ec95b7a520b70721245"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/20-wrist-extension-installed.jpg",
+     "size": 38406,
+     "git_blob_sha": "32722275bf1ade25fe8a5c1e1ade1818715a560d",
+     "sha256": "a1276cc9aa370983c460fb6a6c3ef3accc4eb050c5012b61b1f41c18dfa19367"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/21-gripper-linkage-installed.jpg",
+     "size": 51895,
+     "git_blob_sha": "85c23005f04176562203bea4a29753b37a7c5a5c",
+     "sha256": "8a5886da8dcdbae744f24c7965c3860dcdfa15f1059bfb932aafbf14f0d7dba0"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/22-arm-with-gripper-linkage.jpg",
+     "size": 144703,
+     "git_blob_sha": "132cc0afa19456ade5340d77cdd7644dd3aaf130",
+     "sha256": "a50cc6d91c0dddcc69240b2dd0b10fdd3e4413c78126b0c89efd49bd6c0edd7b"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/23-camera-mount-parts.jpg",
+     "size": 128272,
+     "git_blob_sha": "72f8fcd47e38484c62b09d6b8521b15ceddc8e07",
+     "sha256": "eb908d3b238f77b123397f2d0151a7dd4b1d04456103a0b9dbc94fff1175c626"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/24-camera-and-mount-plate.jpg",
+     "size": 92556,
+     "git_blob_sha": "2251067afd97970e2251d4c346c2612e4bd1f27e",
+     "sha256": "d5390b48574a49553f46f6910e18dcdc2ec97ac5e09060ea60cee83fc850de50"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/25-install-camera-mount.jpg",
+     "size": 123373,
+     "git_blob_sha": "15fd78946679765bf89bd840ba6a403eeeb17521",
+     "sha256": "c91bb52eae54dcb1d08d6561be3dbeba9f70b3120ca63cfb312155d4808a81ae"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/26-camera-mount-installed.jpg",
+     "size": 167444,
+     "git_blob_sha": "c9d4efaefaa1b579db96a9d83fc015eeec28892c",
+     "sha256": "7073ecb1b78f7cd039ec413ed95c7d755af662f8a7c2dfdea2bea3e5c283755c"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/27-optional-gripper-friction-pads.jpg",
+     "size": 69443,
+     "git_blob_sha": "9a6898b0fc07dcffccbed02423b5c894879e8907",
+     "sha256": "a56c8a9c42c5c565d02bfd50d3317d0580ec34d7c7e1f67fddee89b68a6f6b12"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/28-controller-board-and-cover.jpg",
+     "size": 119456,
+     "git_blob_sha": "157f62d1abe30b604d4a11e164345bd9026f63b7",
+     "sha256": "5248643dfe9c11dafef4e8a1d7277fcf72ae1d4d723e0c048ef75276a8035d3c"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/29-controller-board-installed.jpg",
+     "size": 133273,
+     "git_blob_sha": "74e49420b1fe829e55db41663cb2404801968829",
+     "sha256": "5c1722dc87fd5f6384f244e21738e5cfe016385bd437b0754b4ad8e137948fbd"
+    },
+    {
+     "path": "am-arm200/media/assembly/follower/30-follower-arm-complete.jpg",
+     "size": 160273,
+     "git_blob_sha": "2adfdf6abf95cdcb48ba7cf1e560c327caa383db",
+     "sha256": "cc7fe53e44b7d0867651d15ed472c9050b5f4eb2a5654215d04209a8959ff204"
+    },
+    {
+     "path": "am-arm200/media/assembly/leader/01-servo-id-wiring.jpg",
+     "size": 232171,
+     "git_blob_sha": "bce65bb9d047e8906f74e1d67d954660e386a4a0",
+     "sha256": "375e613f3d06aa939ce4eedad7b6567f69892e81757819d5e66f0384376c15b2"
+    },
+    {
+     "path": "am-arm200/media/assembly/leader/02-servo-id-sequence.jpg",
+     "size": 233339,
+     "git_blob_sha": "7ff06eb66374f33a0a57c137811f57b0e738db77",
+     "sha256": "9f6b4c980058b2e744f96f75cc2d50e2e803bab272aea437e36d86fc5d3cc5e2"
+    },
+    {
+     "path": "am-arm200/media/assembly/leader/03-base-servo-installed.jpg",
+     "size": 223145,
+     "git_blob_sha": "de52c0f673675bf03abcf6aee55b278dc53ae658",
+     "sha256": "89d31379e3dea3ef0eab873cc46d203593e0312054121cbe107b1ad13e0449a9"
+    },
+    {
+     "path": "am-arm200/media/assembly/leader/04-shoulder-servo-installed.jpg",
+     "size": 205061,
+     "git_blob_sha": "9f6e6b1b8097b0e6210a7e11866115a18311283a",
+     "sha256": "9288c0f12c0487e1ee8f6711290a87d1647e4ad44d20702976b9a1c8b39b173d"
+    },
+    {
+     "path": "am-arm200/media/assembly/leader/05-shoulder-upright-installed.jpg",
+     "size": 183575,
+     "git_blob_sha": "e906d48e70981e0b36fa38eec6f9eef58553943c",
+     "sha256": "c6bc698385bded53158b38971dfdc1f3b6e48c8b6a430f5622c660398f964087"
+    },
+    {
+     "path": "am-arm200/media/assembly/leader/06-upper-arm-link-installed.jpg",
+     "size": 174954,
+     "git_blob_sha": "2076a18d118c23d8e4f52ed61e45138de9f9c5ae",
+     "sha256": "97e707e34a370d079e9be6b97d17484438cb8e646a8d2cbbfc8d1d1d3dd0d60a"
+    },
+    {
+     "path": "am-arm200/media/assembly/leader/07-elbow-servo-installed.jpg",
+     "size": 122519,
+     "git_blob_sha": "b293c53f7285e0b5715b32f2008caa791fea9cb5",
+     "sha256": "f81d88e5dc3dd68880d44c4cbf1db7a7a7693adf863884925341ad5c5811a413"
+    },
+    {
+     "path": "am-arm200/media/assembly/leader/08-elbow-link-installed.jpg",
+     "size": 136112,
+     "git_blob_sha": "14b25a3060c07ded942360c44efae5f77288e990",
+     "sha256": "daf1cf6229c6564f5438110838499fd56989d159fcd33413a1a74ac5418e6203"
+    },
+    {
+     "path": "am-arm200/media/assembly/leader/09-j56-heat-set-inserts.jpg",
+     "size": 71269,
+     "git_blob_sha": "8972164170265c849bcd067f6b8a5861ae11e96b",
+     "sha256": "edfbbc72019ab8a3384212df3af3001a861ff87abfa6cb85748a4714d6e8c31d"
+    },
+    {
+     "path": "am-arm200/media/assembly/leader/10-j56-inserts-installed.jpg",
+     "size": 59386,
+     "git_blob_sha": "046d20c99343aae451283cd67b0e8d8c21d8ca1f",
+     "sha256": "3d41a773f7b23123c35fb21687df22b7e1052e6014057ff403d3d89d3bc7a21b"
+    },
+    {
+     "path": "am-arm200/media/assembly/leader/11-wrist-servo-installed.jpg",
+     "size": 105593,
+     "git_blob_sha": "60a9dd605abe0419923a422d1b65e6b9507f8405",
+     "sha256": "f94b4fd46f6f3b6a8395f81c9a650d1bdc42c49b125e29c3383c25158b8c4424"
+    },
+    {
+     "path": "am-arm200/media/assembly/leader/12-bearing-and-wrist-parts.jpg",
+     "size": 212435,
+     "git_blob_sha": "c5a8d5a449a38d96397f45fe5128b000107b3920",
+     "sha256": "c5e57d80f516bb201de252ce013b45b430daa68955973f3b76470d67e12e22d8"
+    },
+    {
+     "path": "am-arm200/media/assembly/leader/13-wrist-bearing-installed.jpg",
+     "size": 66451,
+     "git_blob_sha": "1a97c9d3e33c47a65142f68135fa981ca3797606",
+     "sha256": "b3dbe12134a346af6cb34de3ab6de1ae8351fa990176a7afbf046c90166d97c7"
+    },
+    {
+     "path": "am-arm200/media/assembly/leader/14-wrist-cover-installed.jpg",
+     "size": 68203,
+     "git_blob_sha": "e3f17e274765ba2223b1054876281dd3be01036e",
+     "sha256": "06d791ecce11e37cc470a710c1d7656091018783d5fc6c64b15a5817e57003d2"
+    },
+    {
+     "path": "am-arm200/media/assembly/leader/15-gripper-linkage-installed.jpg",
+     "size": 150725,
+     "git_blob_sha": "1f2438f51433078ff9a723c11442ed7338364e45",
+     "sha256": "c26f557c6baaa44e55ab9c2e0e718fc255dbd6eaf29e90887147e01a3865a2d6"
+    },
+    {
+     "path": "am-arm200/media/assembly/leader/16-gripper-servo-installed.jpg",
+     "size": 131589,
+     "git_blob_sha": "8faff9deaeea54da2182819f1ede931ef424ed82",
+     "sha256": "506cefceca1ba69e1abb71859714a4e9b5b78c0b25c5b932eadb4100bc59c5e1"
+    },
+    {
+     "path": "am-arm200/media/assembly/leader/17-gripper-installed.jpg",
+     "size": 174558,
+     "git_blob_sha": "6404370fd732f5f65bae822a21ec15a583ed79e1",
+     "sha256": "d9fff8ed2234a34e6b09e289d31528415dda0a0480c90bc398b1168943318776"
+    },
+    {
+     "path": "am-arm200/media/assembly/leader/18-controller-board-installed.jpg",
+     "size": 221275,
+     "git_blob_sha": "8c5d0ce53aeb30462fc15deda49c30bf5599c5fe",
+     "sha256": "e06fc6d08b0fb8a06477d797de87fd925484a135936ce9b9d7985acbed6b55b5"
+    },
+    {
+     "path": "am-arm200/media/assembly/leader/19-leader-arm-complete.jpg",
+     "size": 124633,
+     "git_blob_sha": "8f1716c95ceb71a5761795acace8c40bf2641774",
+     "sha256": "f931544501cc8550e7325e82ad964f2bb77528d9a8cf00bc76ae4170dc73e56c"
+    },
+    {
+     "path": "am-arm200/media/assembly/leader/20-servo-id-layout.jpg",
+     "size": 125817,
+     "git_blob_sha": "db3ac0ad78f8a041eced92b6d7c2d32b9fd2a2e8",
+     "sha256": "29f896a6ee7351efee040f63586d374be81fd8a486dddb43ea10ad148e8b1636"
+    },
+    {
+     "path": "am-arm200/stl/follower/OB_F_Camera.stl",
+     "size": 1230884,
+     "git_blob_sha": "ca70f72806a08b5608a4ad40deddb5f0622c67ca",
+     "sha256": "50af146d0cd09a6fcbe9080bdaf861a11c245860063facf1a68cc07baedb4704"
+    },
+    {
+     "path": "am-arm200/stl/follower/OB_F_J3_Shoulder.stl",
+     "size": 6236984,
+     "git_blob_sha": "027d5b4377a066ee8aee0e2d9956d5bc9b7a1fed",
+     "sha256": "bf153f1354e1d4a51a56c7152adf7cd3fb786cc2c5fda41cf86fddb0194f7d73"
+    },
+    {
+     "path": "am-arm200/stl/follower/OB_F_J4_Elbow.stl",
+     "size": 4995584,
+     "git_blob_sha": "e4451103b8d163246db9d3247b0cf779995b1d3b",
+     "sha256": "72ab708646a7787a82dd7db13b70efe5a72c36f53b9ab90f24dc3f178d169341"
+    },
+    {
+     "path": "am-arm200/stl/follower/OB_F_J56_Bottom.stl",
+     "size": 389084,
+     "git_blob_sha": "cc8f7c2996010babd70a891afd1ea556cd6aa80a",
+     "sha256": "6e42ea1adfdba3fbbfbb243e3e4c583d5807c973e7252a8b8d366a66b5551a0e"
+    },
+    {
+     "path": "am-arm200/stl/follower/OB_F_J56_Top.stl",
+     "size": 70884,
+     "git_blob_sha": "bfc7e8400d703e756989a10ce50fd49b4797c491",
+     "sha256": "93d935173d91225e62599986d65d1b93f0d0b5d38bb2b6012842e0bbf9116c6c"
+    },
+    {
+     "path": "am-arm200/stl/follower/OB_F_J56_Wrist_Housing.stl",
+     "size": 815434,
+     "git_blob_sha": "bef5fd3484249dffd560d3bab091ba6c2e7bbeb0",
+     "sha256": "379be9077e3b05e7d8db9f5efc4bb5c02eeb27ac36254b116b20942f226bf107"
+    },
+    {
+     "path": "am-arm200/stl/follower/OB_F_J5_Elbow_Wrist_Bracket.stl",
+     "size": 1776284,
+     "git_blob_sha": "10e7c512bf8bde14507520f82f5c995b41fce55b",
+     "sha256": "b55448f882eaf6be9a2b8e4024f2d8cdd3e542379c98cba7f9d179775d8d1cfe"
+    },
+    {
+     "path": "am-arm200/stl/follower/OB_F_J5_Pin_Bearing.stl",
+     "size": 92784,
+     "git_blob_sha": "8e1a72613c564871e0a1ae7472966c02f448fc85",
+     "sha256": "65d81cb5341416e5af27ee43041d95b9f4dbfa6a013b0c545e894d6a55f39d90"
+    },
+    {
+     "path": "am-arm200/stl/follower/OB_F_J5_Pin_No_Bearing.stl",
+     "size": 108184,
+     "git_blob_sha": "7a8ff94dfb2eb1a563138c5cbcf73dbbd432645a",
+     "sha256": "b3f6599429312bef8af4c3c185cc085412550079b538cbb2eb70606a677a2b08"
+    },
+    {
+     "path": "am-arm200/stl/follower/OB_F_J7_Gripper.stl",
+     "size": 2169984,
+     "git_blob_sha": "82ed3a7c4b0f768c8b3436fa917c0c47ebd664a4",
+     "sha256": "abcd081c630da43f6b95b5dbd1b87ebf9d55b9975cc2eb9de50ac02d8574f172"
+    },
+    {
+     "path": "am-arm200/stl/follower/OB_F_J7_Jaw.stl",
+     "size": 1065284,
+     "git_blob_sha": "5dbdbdab8d40536ff410f4e73d85a764c337174a",
+     "sha256": "d8ca509cabaea805cefa4960c577422012b4e6c69d3fbc84a0da0e840dcfc908"
+    },
+    {
+     "path": "am-arm200/stl/follower/OB_F_WaveShare_Mounting_Plate.stl",
+     "size": 95284,
+     "git_blob_sha": "57371e1081e342bb3531bea4b92b957b8a55ab41",
+     "sha256": "aafb66bb9eba944b2806861596cf5fc8cd833420e866819c0a9926728f95d49a"
+    },
+    {
+     "path": "am-arm200/stl/follower/O_F_J1_Base.stl",
+     "size": 2852784,
+     "git_blob_sha": "7ecc5bd74f1d333e5c9758b601f8a5b40c886bfa",
+     "sha256": "d71af42a84a46338053acaa1f3f415e765a517becbac7566a19376ef6025abc1"
+    },
+    {
+     "path": "am-arm200/stl/follower/O_F_J2_Rotation.stl",
+     "size": 3355684,
+     "git_blob_sha": "a2e7817c109fdd8d9236ba6661633c58404a3d3f",
+     "sha256": "787767c560a5b623e817d5b4b7df582cb13afcf27580be8a6c386382e6b16d18"
+    },
+    {
+     "path": "am-arm200/stl/leader/O_L_J1_Base.stl",
+     "size": 1534784,
+     "git_blob_sha": "33be1919986b6d021b477c660c75a4e3617edd2d",
+     "sha256": "dc092500fdde407c90db9cd5de439a783feec9bc3ecb3233b4a7ff27f7fc5b38"
+    },
+    {
+     "path": "am-arm200/stl/leader/O_L_J2_Rotation.stl",
+     "size": 1844484,
+     "git_blob_sha": "78e5e7319ce6e0c32fe286be82fa8fa94291acaf",
+     "sha256": "0be4a6d1f805f6f3f237b639880663e50f0b33d5304a47ed13b5eb5a14da2c28"
+    },
+    {
+     "path": "am-arm200/stl/leader/O_L_J3_Shoulder.stl",
+     "size": 2861284,
+     "git_blob_sha": "0d41567248d5f0c1d93bcabe7f566bbf0fdf3be2",
+     "sha256": "7420217fd7f02e507920137f6e5b83d2a8b627b07833e11e67f4e3f40c171f28"
+    },
+    {
+     "path": "am-arm200/stl/leader/O_L_J4_Elbow.stl",
+     "size": 3505984,
+     "git_blob_sha": "a7737c61fab8ee49975a30802f90a5eb969cb74e",
+     "sha256": "92399d4018c4f5a8c168f88352c5e8e4ffcace05ab11629e53ef9f67f1185391"
+    },
+    {
+     "path": "am-arm200/stl/leader/O_L_J56_Bottom.stl",
+     "size": 389084,
+     "git_blob_sha": "cc8f7c2996010babd70a891afd1ea556cd6aa80a",
+     "sha256": "6e42ea1adfdba3fbbfbb243e3e4c583d5807c973e7252a8b8d366a66b5551a0e"
+    },
+    {
+     "path": "am-arm200/stl/leader/O_L_J56_Wrist_Housing.stl",
+     "size": 815434,
+     "git_blob_sha": "bef5fd3484249dffd560d3bab091ba6c2e7bbeb0",
+     "sha256": "379be9077e3b05e7d8db9f5efc4bb5c02eeb27ac36254b116b20942f226bf107"
+    },
+    {
+     "path": "am-arm200/stl/leader/O_L_J5_Elbow_Wrist_Bracket.stl",
+     "size": 1776284,
+     "git_blob_sha": "10e7c512bf8bde14507520f82f5c995b41fce55b",
+     "sha256": "b55448f882eaf6be9a2b8e4024f2d8cdd3e542379c98cba7f9d179775d8d1cfe"
+    },
+    {
+     "path": "am-arm200/stl/leader/O_L_J5_Pin_Bearing.stl",
+     "size": 92784,
+     "git_blob_sha": "8e1a72613c564871e0a1ae7472966c02f448fc85",
+     "sha256": "65d81cb5341416e5af27ee43041d95b9f4dbfa6a013b0c545e894d6a55f39d90"
+    },
+    {
+     "path": "am-arm200/stl/leader/O_L_J5_Pin_No_Bearing.stl",
+     "size": 108184,
+     "git_blob_sha": "7a8ff94dfb2eb1a563138c5cbcf73dbbd432645a",
+     "sha256": "b3f6599429312bef8af4c3c185cc085412550079b538cbb2eb70606a677a2b08"
+    },
+    {
+     "path": "am-arm200/stl/leader/O_L_J7_Handle.stl",
+     "size": 859584,
+     "git_blob_sha": "6befcdc764c54eea5e9f006213dbde146546951b",
+     "sha256": "dfc21fbb7cea96bf087c437c3bb5b42d3a526f5185b0a21a17517546ed5763c8"
+    },
+    {
+     "path": "am-arm200/stl/leader/O_L_J7_Trigger.stl",
+     "size": 2489284,
+     "git_blob_sha": "8b9ceecfccde025a27a260249350bc4fb9444624",
+     "sha256": "dcb668647dcc13e6aecb0734623965cac84230fdfe595caebdc23ee78325bf62"
+    },
+    {
+     "path": "am-arm200/stl/leader/O_L_J7_Wrist_Roll.stl",
+     "size": 2297684,
+     "git_blob_sha": "d5add35a789fe8bbcc90916dbcaa224b4fe1b186",
+     "sha256": "32c57bb1b0d0b7bdde6f3bf2cfcd083b841c51742645963a20178bda22dcfc35"
+    },
+    {
+     "path": "am-arm200/stl/leader/O_L_WaveShare_Mounting_Plate.stl",
+     "size": 95284,
+     "git_blob_sha": "57371e1081e342bb3531bea4b92b957b8a55ab41",
+     "sha256": "aafb66bb9eba944b2806861596cf5fc8cd833420e866819c0a9926728f95d49a"
+    },
+    {
+     "path": "am-arm200/stp/follower/OB_F_Camera.stp",
+     "size": 1689385,
+     "git_blob_sha": "ed646e8cd280f94a4ddae2779e895dfe62f6ee44",
+     "sha256": "a8e793c69101f9c52ece284ad80f611779d10cb299ef9708f4c2120d35d0a249"
+    },
+    {
+     "path": "am-arm200/stp/follower/OB_F_J3_Shoulder.stp",
+     "size": 4431984,
+     "git_blob_sha": "f7b14aa56385ff6e2c464320882cb554bb8cc328",
+     "sha256": "cb5970848a5ac9fb33568e0ba33df7969930cb50c37412eebdf11648e99d16c9"
+    },
+    {
+     "path": "am-arm200/stp/follower/OB_F_J4_Elbow.stp",
+     "size": 4738325,
+     "git_blob_sha": "85f4413b6f3169473474d27853c8e69dc36aa1e2",
+     "sha256": "d03c0a33ec49757f6611587f019c25a4a11e2560be5da25d98e015f9750cb844"
+    },
+    {
+     "path": "am-arm200/stp/follower/OB_F_J56_Bottom.stp",
+     "size": 423549,
+     "git_blob_sha": "8214ce386912c59511df40aac1d889b2f7c27f88",
+     "sha256": "a3d02b0b41a1e4689b6584a9f25105f0f1feba9324817be63640b7c4be8906d2"
+    },
+    {
+     "path": "am-arm200/stp/follower/OB_F_J56_Top.stp",
+     "size": 63079,
+     "git_blob_sha": "23a0df8ed7ba7a75e8389ba6915d6eba30edeb2d",
+     "sha256": "799000c2ec89c13f13d4be34578802d31521875fd7eed04c8504afa53efa23e1"
+    },
+    {
+     "path": "am-arm200/stp/follower/OB_F_J56_Wrist_Housing.stp",
+     "size": 542713,
+     "git_blob_sha": "bf983487311c535bce980d796f09d5230cc23441",
+     "sha256": "04dda1b8e2c6917655be1c9edcff9c0808499ff18b19ff1bebd41a47fecd44f7"
+    },
+    {
+     "path": "am-arm200/stp/follower/OB_F_J5_Elbow_Wrist_Bracket.stp",
+     "size": 1177130,
+     "git_blob_sha": "f4457fcde555489ad378738805fceaed2b861a72",
+     "sha256": "7339a27b8c522993da6bd09e00e2818b7503b06fce1f3895103879f560ff9128"
+    },
+    {
+     "path": "am-arm200/stp/follower/OB_F_J5_Pin_Bearing.stp",
+     "size": 44127,
+     "git_blob_sha": "9729bef3b18191df5c3f28bad73b213303fad9d2",
+     "sha256": "a33bfcacbf290aaf76184825c79e80384d3b7629ba14136f0d3a212809685ef5"
+    },
+    {
+     "path": "am-arm200/stp/follower/OB_F_J5_Pin_No_Bearing.stp",
+     "size": 102252,
+     "git_blob_sha": "56a961eb65b60d7f5a0fce65d3a4692f3c962764",
+     "sha256": "e190f004b41bb1243ea9be1c8c1f668154f2c1bc53bc2aa8624664bc9e5dcc1b"
+    },
+    {
+     "path": "am-arm200/stp/follower/OB_F_J7_Gripper.stp",
+     "size": 1373017,
+     "git_blob_sha": "b69dab154803f89816cd0101dac445def1ece9b9",
+     "sha256": "9427b0e88f6b96e01120ca6f8d94ea302bc98e132442b1766316abf101e6ad43"
+    },
+    {
+     "path": "am-arm200/stp/follower/OB_F_J7_Jaw.stp",
+     "size": 716929,
+     "git_blob_sha": "dde12154fdf81dbc49584458cafd4bad97adda04",
+     "sha256": "e8065e79c861fbc7728dc125a980afb9dc08c2090ee5553a2abad85d14c055fd"
+    },
+    {
+     "path": "am-arm200/stp/follower/OB_F_WaveShare_Mounting_Plate.stp",
+     "size": 49079,
+     "git_blob_sha": "7da6f2f418531aa1b36c8bc15e882edc984e7689",
+     "sha256": "16510f5aedf04186d34aa279207d0d354d4b08c1d179a46a9974b1430d0702f8"
+    },
+    {
+     "path": "am-arm200/stp/follower/O_F_J1_Base.stp",
+     "size": 1191099,
+     "git_blob_sha": "2368847f39bd1537de65718ee4fbec74f83bd810",
+     "sha256": "4cb4d03055b0a51c45f91778ce88fb4b5499f7de413b893dd757d324d5b8e068"
+    },
+    {
+     "path": "am-arm200/stp/follower/O_F_J2_Rotation.stp",
+     "size": 3147223,
+     "git_blob_sha": "0024e21dfc08af4a24e04bde8f4adb757e258bf0",
+     "sha256": "dc728556b779944e7924fdd96579f984112ba043392a14e4214ab8b19d79d03c"
+    },
+    {
+     "path": "am-arm200/stp/leader/O_L_J1_Base.stp",
+     "size": 782658,
+     "git_blob_sha": "f31e1b7890cd496a991af7d7403c3ce990a9c63c",
+     "sha256": "802a87719cea0759bbcf1f4ec5928352b5c0181dc84ad4a3c67b772afb20d61f"
+    },
+    {
+     "path": "am-arm200/stp/leader/O_L_J2_Rotation.stp",
+     "size": 1286714,
+     "git_blob_sha": "53791477e6d3cc25b6d8f72931d94db665ccee9f",
+     "sha256": "2b16e6686d4836a24f0f66d3fa5a3648fe697d50220a81018abf7f995adf8b82"
+    },
+    {
+     "path": "am-arm200/stp/leader/O_L_J3_Shoulder.stp",
+     "size": 2249766,
+     "git_blob_sha": "67b023bac7369946bde8d7172f4671600539e51c",
+     "sha256": "db3059a25f30d4d3135aa0e179247731371db0986a651ee31efa52a042acd58f"
+    },
+    {
+     "path": "am-arm200/stp/leader/O_L_J4_Elbow.stp",
+     "size": 2616311,
+     "git_blob_sha": "afab2bafe2971fe120072d743797675e0af2d940",
+     "sha256": "5617c6ac8a169a66a25e79e61d6ff228856d5dc31d1d6d12ba8a67bc071c1f1e"
+    },
+    {
+     "path": "am-arm200/stp/leader/O_L_J56_Bottom.stp",
+     "size": 423549,
+     "git_blob_sha": "8214ce386912c59511df40aac1d889b2f7c27f88",
+     "sha256": "a3d02b0b41a1e4689b6584a9f25105f0f1feba9324817be63640b7c4be8906d2"
+    },
+    {
+     "path": "am-arm200/stp/leader/O_L_J56_Wrist_Housing.stp",
+     "size": 542713,
+     "git_blob_sha": "bf983487311c535bce980d796f09d5230cc23441",
+     "sha256": "04dda1b8e2c6917655be1c9edcff9c0808499ff18b19ff1bebd41a47fecd44f7"
+    },
+    {
+     "path": "am-arm200/stp/leader/O_L_J5_Elbow_Wrist_Bracket.stp",
+     "size": 1177130,
+     "git_blob_sha": "f4457fcde555489ad378738805fceaed2b861a72",
+     "sha256": "7339a27b8c522993da6bd09e00e2818b7503b06fce1f3895103879f560ff9128"
+    },
+    {
+     "path": "am-arm200/stp/leader/O_L_J5_Pin_Bearing.stp",
+     "size": 44127,
+     "git_blob_sha": "9729bef3b18191df5c3f28bad73b213303fad9d2",
+     "sha256": "a33bfcacbf290aaf76184825c79e80384d3b7629ba14136f0d3a212809685ef5"
+    },
+    {
+     "path": "am-arm200/stp/leader/O_L_J5_Pin_No_Bearing.stp",
+     "size": 102252,
+     "git_blob_sha": "56a961eb65b60d7f5a0fce65d3a4692f3c962764",
+     "sha256": "e190f004b41bb1243ea9be1c8c1f668154f2c1bc53bc2aa8624664bc9e5dcc1b"
+    },
+    {
+     "path": "am-arm200/stp/leader/O_L_J7_Handle.stp",
+     "size": 346652,
+     "git_blob_sha": "75cbca1a0a180688e92a26feaeefc396a71d855b",
+     "sha256": "a9959f15b6edab40e96bff3dab8cf97933eaae1f1945ff6a0cdebdbe3e20dd7a"
+    },
+    {
+     "path": "am-arm200/stp/leader/O_L_J7_Trigger.stp",
+     "size": 909194,
+     "git_blob_sha": "75a5eebdd3c6829758961c8671a7be986934ca34",
+     "sha256": "853a61b70caaded4992ede77166b918dabcb1ed30918d125589920b64de91c5a"
+    },
+    {
+     "path": "am-arm200/stp/leader/O_L_J7_Wrist_Roll.stp",
+     "size": 1020962,
+     "git_blob_sha": "c034a82e4a5e5d79636cbe59a756cef3888926ba",
+     "sha256": "db58272c0c5f6011275f4cce1001c92011ecdd220722956b468351d783d97df8"
+    },
+    {
+     "path": "am-arm200/stp/leader/O_L_WaveShare_Mounting_Plate.stp",
+     "size": 49079,
+     "git_blob_sha": "7da6f2f418531aa1b36c8bc15e882edc984e7689",
+     "sha256": "16510f5aedf04186d34aa279207d0d354d4b08c1d179a46a9974b1430d0702f8"
+    }
+   ],
+   "excluded_from_mirror": [
+    {
+     "path": "am-arm200-pro/README.md",
+     "size": 320,
+     "reason": "Pro variant (STS3250 servos); not this build"
+    },
+    {
+     "path": "am-arm200-pro/urdf/am-arm200pro-meshes/left_Base.STL",
+     "size": 4675284,
+     "reason": "Pro variant (STS3250 servos); not this build"
+    },
+    {
+     "path": "am-arm200-pro/urdf/am-arm200pro-meshes/left_Fixed_Jaw.STL",
+     "size": 4365284,
+     "reason": "Pro variant (STS3250 servos); not this build"
+    },
+    {
+     "path": "am-arm200-pro/urdf/am-arm200pro-meshes/left_Lower_Arm.STL",
+     "size": 6017984,
+     "reason": "Pro variant (STS3250 servos); not this build"
+    },
+    {
+     "path": "am-arm200-pro/urdf/am-arm200pro-meshes/left_Moving_Jaw.STL",
+     "size": 75184,
+     "reason": "Pro variant (STS3250 servos); not this build"
+    },
+    {
+     "path": "am-arm200-pro/urdf/am-arm200pro-meshes/left_Rotation_Pitch.STL",
+     "size": 11185834,
+     "reason": "Pro variant (STS3250 servos); not this build"
+    },
+    {
+     "path": "am-arm200-pro/urdf/am-arm200pro-meshes/left_Upper_Arm.STL",
+     "size": 12002734,
+     "reason": "Pro variant (STS3250 servos); not this build"
+    },
+    {
+     "path": "am-arm200-pro/urdf/am-arm200pro-meshes/left_Wrist_Pitch_Roll.STL",
+     "size": 158984,
+     "reason": "Pro variant (STS3250 servos); not this build"
+    },
+    {
+     "path": "am-arm200-pro/urdf/am-arm200pro-meshes/left_camera.STL",
+     "size": 159484,
+     "reason": "Pro variant (STS3250 servos); not this build"
+    },
+    {
+     "path": "am-arm200-pro/urdf/am-arm200pro-meshes/left_wrist_yaw.STL",
+     "size": 8459284,
+     "reason": "Pro variant (STS3250 servos); not this build"
+    },
+    {
+     "path": "am-arm200-pro/urdf/urdf/am-arm200pro.urdf",
+     "size": 12774,
+     "reason": "Pro variant (STS3250 servos); not this build"
+    },
+    {
+     "path": "am-arm200/media/am-arm200-banner.png",
+     "size": 1650341,
+     "reason": "banner image with text; see upstream"
+    },
+    {
+     "path": "am-arm200/media/demo-am200.gif",
+     "size": 8270875,
+     "reason": "demo animation, 8 MB; see upstream"
+    },
+    {
+     "path": "am-arm200/urdf/am-arm200-meshes/left_Base.STL",
+     "size": 6407934,
+     "reason": "simulation meshes (URDF); see upstream"
+    },
+    {
+     "path": "am-arm200/urdf/am-arm200-meshes/left_Fixed_Jaw.STL",
+     "size": 201084,
+     "reason": "simulation meshes (URDF); see upstream"
+    },
+    {
+     "path": "am-arm200/urdf/am-arm200-meshes/left_Lower_Arm.STL",
+     "size": 5997784,
+     "reason": "simulation meshes (URDF); see upstream"
+    },
+    {
+     "path": "am-arm200/urdf/am-arm200-meshes/left_Moving_Jaw.STL",
+     "size": 76184,
+     "reason": "simulation meshes (URDF); see upstream"
+    },
+    {
+     "path": "am-arm200/urdf/am-arm200-meshes/left_Rotation_Pitch.STL",
+     "size": 7940934,
+     "reason": "simulation meshes (URDF); see upstream"
+    },
+    {
+     "path": "am-arm200/urdf/am-arm200-meshes/left_Upper_Arm.STL",
+     "size": 8062634,
+     "reason": "simulation meshes (URDF); see upstream"
+    },
+    {
+     "path": "am-arm200/urdf/am-arm200-meshes/left_Wrist_Pitch_Roll.STL",
+     "size": 158884,
+     "reason": "simulation meshes (URDF); see upstream"
+    },
+    {
+     "path": "am-arm200/urdf/am-arm200-meshes/left_camera.STL",
+     "size": 157134,
+     "reason": "simulation meshes (URDF); see upstream"
+    },
+    {
+     "path": "am-arm200/urdf/am-arm200-meshes/left_wrist_yaw.STL",
+     "size": 12614684,
+     "reason": "simulation meshes (URDF); see upstream"
+    },
+    {
+     "path": "am-arm200/urdf/urdf/am-arm200.urdf",
+     "size": 12423,
+     "reason": "simulation meshes (URDF); see upstream"
+    }
+   ]
+  }
+ ]
+}
