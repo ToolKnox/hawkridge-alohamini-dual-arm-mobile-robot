@@ -319,6 +319,8 @@ your ports allow, and test them at the lower resolution the software sets for ex
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-alohamini-dual-arm-mobile-robot/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=alohamini-dual-arm-mobile-robot)
 - [Bill of Material (PDF)](docs/AlohaMini2%20Dual-Arm%20Mobile%20Robot%20with%20Lift%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/AlohaMini2%20Dual-Arm%20Mobile%20Robot%20with%20Lift%20-%20Build%20Guide.pdf)
 
